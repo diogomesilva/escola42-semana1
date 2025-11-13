@@ -1,0 +1,25 @@
+CREATE TABLE accounts (
+    numero TEXT PRIMARY KEY,
+    titular TEXT NOT NULL,
+    saldo FLOAT,
+    limite FLOAT,
+    data_abertura TEXT
+);
+
+sqlite3 rush_2.db
+
+SELECT name FROM sqlite_master WHERE type='table';
+
+SELECT name FROM accounts;
+
+SELECT count(*) FROM accounts;
+
+## 64 +67
+
+JSONL - 67 de carga - 2 duplicados
+CSV - 64 de carga - 6 duplicados
+
+TOTAL CARGA (JSONL + CSV)
+    - 125 TOTAL
+    - 06 dupllicados entre eles
+

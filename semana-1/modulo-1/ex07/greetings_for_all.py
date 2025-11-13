@@ -1,0 +1,6 @@
+def greeting(name: str = "42") -> None:
+    """
+    receives a name and prints a greeting
+    """
+    # seu codigo
+    print("Hello " + name)
